@@ -1,0 +1,51 @@
+BASES DE DATOS
+
+---------MONGO------------
+
+use db_usuario;
+
+// Crear colección usuario si no existe
+db.createCollection("usuario");
+
+// Insertar documentos
+db.usuario.insertMany([
+    { idUsuario: 4, nombre: "supervisor", clave: "SuperV1s0r!" },
+    { idUsuario: 5, nombre: "lucia.perez", clave: "luP3r3z.2025" },
+    { idUsuario: 6, nombre: "invitado", clave: "guest" },
+    { idUsuario: 7, nombre: "marta.sanchez", clave: "M4rt4.S4nch3z" }
+]);
+
+----------MYSQL----------
+- Crear la base de datos
+CREATE DATABASE IF NOT EXISTS db_operacion;
+USE db_operacion;
+
+-- Crear la tabla 'operacion'
+CREATE TABLE IF NOT EXISTS operacion (
+    id_operacion VARCHAR(36) NOT NULL PRIMARY KEY,
+    id_cliente INT,
+    tipo_operacion VARCHAR(50),
+    total DOUBLE
+);
+
+-- Insertar 10 registros de ejemplo
+INSERT INTO operacion (id_operacion, id_cliente, tipo_operacion, total) VALUES
+(UUID(), 5, 'COMPRA', 85.20),
+(UUID(), 1, 'DEVOLUCION', 150.50),
+(UUID(), 7, 'VENTA', 990.00),
+(UUID(), 2, 'ABONO', 75.00),
+(UUID(), 5, 'COMPRA', 12.75),
+(UUID(), 8, 'VENTA', 345.30),
+(UUID(), 3, 'COMPRA', 510.10),
+(UUID(), 1, 'VENTA', 22.80),
+(UUID(), 9, 'DEVOLUCION', 250.00),
+(UUID(), 4, 'COMPRA', 730.40);
+
+
+----------POSTGRES----------
+
+> TABLA CREADA MEDIANTE EL CODIGO INTERNO DE SPRINGBOOT
+
+INSERT INTO public.producto
+( nombre, precio)
+VALUES( 'pedro ', 15076.50);

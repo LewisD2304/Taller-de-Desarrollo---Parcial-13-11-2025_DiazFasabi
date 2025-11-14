@@ -1,0 +1,35 @@
+2025-11-13T23:42:31.451-05:00  INFO 23656 --- [producto] [main] c.lewis.ms.producto.ProductoApplication  : Starting ProductoApplication using Java 17.0.11 with PID 23656 (D:\D_OFICIAL 2025\PARCIAL_TD_DIAZFASABI\producto\target\classes started by Lewis Diaz in D:\D_OFICIAL 2025\PARCIAL_TD_DIAZFASABI)
+2025-11-13T23:42:31.455-05:00  INFO 23656 --- [producto] [main] c.lewis.ms.producto.ProductoApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-11-13T23:42:32.751-05:00  INFO 23656 --- [producto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-13T23:42:32.864-05:00  INFO 23656 --- [producto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 96 ms. Found 1 JPA repository interface.
+2025-11-13T23:42:33.818-05:00  INFO 23656 --- [producto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 86 (http)
+2025-11-13T23:42:33.833-05:00  INFO 23656 --- [producto] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-13T23:42:33.835-05:00  INFO 23656 --- [producto] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-13T23:42:33.933-05:00  INFO 23656 --- [producto] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-13T23:42:33.934-05:00  INFO 23656 --- [producto] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2383 ms
+2025-11-13T23:42:34.397-05:00  INFO 23656 --- [producto] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-13T23:42:34.512-05:00  INFO 23656 --- [producto] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-13T23:42:34.588-05:00  INFO 23656 --- [producto] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-13T23:42:35.016-05:00  INFO 23656 --- [producto] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-13T23:42:35.056-05:00  INFO 23656 --- [producto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-13T23:42:35.295-05:00  INFO 23656 --- [producto] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4403bff8
+2025-11-13T23:42:35.295-05:00  INFO 23656 --- [producto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-13T23:42:35.371-05:00  WARN 23656 --- [producto] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-13T23:42:35.413-05:00  INFO 23656 --- [producto] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-13T23:42:36.328-05:00  INFO 23656 --- [producto] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-13T23:42:36.392-05:00  INFO 23656 --- [producto] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13T23:42:36.763-05:00  WARN 23656 --- [producto] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-13T23:42:36.843-05:00  INFO 23656 --- [producto] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-13T23:42:37.728-05:00  INFO 23656 --- [producto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 86 (http) with context path '/'
+2025-11-13T23:42:37.749-05:00  INFO 23656 --- [producto] [main] c.lewis.ms.producto.ProductoApplication  : Started ProductoApplication in 6.98 seconds (process running for 7.378)
+2025-11-13T23:42:46.771-05:00  INFO 23656 --- [producto] [http-nio-86-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-13T23:42:46.772-05:00  INFO 23656 --- [producto] [http-nio-86-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-13T23:42:46.774-05:00  INFO 23656 --- [producto] [http-nio-86-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-13T23:43:01.308-05:00 ERROR 23656 --- [producto] [http-nio-86-exec-10] c.l.m.p.e.GlobalExceptionHandler         : [Global] ? Error no controlado: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
